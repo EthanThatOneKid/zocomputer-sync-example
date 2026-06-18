@@ -2,14 +2,14 @@
 
 Minimal Zo Space sync example.
 
-- Live endpoint: `https://etok.zo.space/api/hello-world`
+- Live page: `https://etok.zo.space/hello-world`
 - Source of truth: `zocomputer-sync-example.zopack.md`
 
 ## Route
 
-| Path | Type | Response |
-|------|------|----------|
-| `/api/hello-world` | API | `hello world` |
+| Path | Type | Result |
+|------|------|--------|
+| `/hello-world` | Page | Minimal public page rendering `hello world` |
 
 ## Sync workflow
 

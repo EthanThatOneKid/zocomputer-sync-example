@@ -11,13 +11,14 @@ exported: 2026-06-18
 
 ## Routes
 
-### `/api/hello-world` (api, public)
+### `/hello-world` (page, public)
 
 ```typescript
-import type { Context } from "hono";
-
-export default (c: Context) => {
-  return c.text("hello world");
-};
+export default function HelloWorldPage() {
+  return (
+    <main className="min-h-screen bg-background text-foreground flex items-center justify-center p-6">
+      <h1 className="text-4xl font-semibold tracking-tight">hello world</h1>
+    </main>
+  );
+}
 ```
-
